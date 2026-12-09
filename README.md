@@ -24,10 +24,10 @@
 
 ## 📊 My GitHub Journey
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lohithsadhu&show_icons=true&theme=transparent&hide_border=true)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lohithsadhu&theme=github)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lohithsadhu&layout=compact&theme=transparent&hide_border=true)
-
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lohithsadhu&theme=github)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lohithsadhu&theme=github)
 ---
 
 <p align="center">
